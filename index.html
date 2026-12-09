@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A little surprise 🎂</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 1. QUIZ -->
+<section class="screen on" id="s1"><div class="card">
+  <h2>Before the surprise…</h2>
+  <div class="bar"><i id="prog"></i></div>
+  <p id="q"></p>
+  <input id="ans" autocomplete="off" placeholder="type your answer" aria-label="Your answer">
+  <p class="msg" id="msg"></p>
+  <button class="btn" id="check">Check</button>
+</div></section>
+
+<!-- 2. CANDLE -->
+<section class="screen" id="s2">
+  <div class="hero" id="hero"></div>
+  <h2>Make a wish, and blow out the candle 🎂</h2>
+  <svg class="cake" id="cake" viewBox="0 0 240 270" aria-hidden="true">
+    <ellipse cx="120" cy="244" rx="106" ry="14" fill="#d9c7a3"/>
+    <rect x="30" y="170" width="180" height="72" rx="14" fill="#f4b6c2"/>
+    <rect x="30" y="170" width="180" height="18" rx="9" fill="#fff3f0"/>
+    <rect x="62" y="118" width="116" height="54" rx="12" fill="#f9cdd5"/>
+    <rect x="62" y="118" width="116" height="15" rx="8" fill="#fff"/>
+    <g fill="#e58a9c"><circle cx="50" cy="212" r="3"/><circle cx="88" cy="222" r="3"/><circle cx="130" cy="214" r="3"/><circle cx="170" cy="224" r="3"/><circle cx="195" cy="208" r="3"/><circle cx="100" cy="150" r="3"/><circle cx="145" cy="155" r="3"/></g>
+    <rect x="113" y="74" width="14" height="46" rx="3" fill="#ffd66b"/><path d="M113 90h14M113 104h14" stroke="#fff" stroke-width="3"/>
+    <circle class="glow" cx="120" cy="52" r="30" fill="#ffd66b" opacity=".3"/>
+    <g class="flame"><path d="M120 34C133 50 135 66 120 72C105 66 107 50 120 34Z" fill="#ff9d3c"/><path d="M120 50C126 58 126 66 120 70C114 66 114 58 120 50Z" fill="#fff3a0"/></g>
+    <g class="smoke" fill="#999"><circle cx="118" cy="40" r="5"/><circle cx="124" cy="28" r="4"/><circle cx="117" cy="16" r="3"/></g>
+  </svg>
+  <p class="msg" id="blowmsg">Tap start, allow the mic, then blow gently 🌬️</p>
+  <div><button class="btn" id="mic">Start</button><button class="btn ghost" id="tap">Can't blow? Tap here</button></div>
+</section>
+
+<!-- 3. CELEBRATION -->
+<section class="screen" id="s3">
+  <div id="balloons"></div>
+  <h1 id="hb"></h1>
+  <p class="wish">🎉 Wishing you the happiest day ever 🎉</p>
+  <button class="btn" id="toGallery">See our memories 📸</button>
+</section>
+
+<!-- 4. GALLERY -->
+<section class="screen" id="s4">
+  <h2>Our little memory lane</h2><p style="margin:0;opacity:.8;font-size:.9rem">tap any photo • swipe or use the arrows</p>
+  <div class="stage">
+    <button class="arrow prev" aria-label="Previous photos" hidden>&#8592;</button>
+    <div class="wall" id="wall"><div class="track" id="track"></div></div>
+    <button class="arrow next" aria-label="More photos">&#8594;</button>
+  </div>
+  <button class="btn" id="toLetter">One last thing… 💌</button>
+</section>
+
+<!-- 5. ENVELOPE -->
+<section class="screen" id="s5">
+  <h2>A letter for you</h2>
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Open the letter"><div class="flap"></div><div class="seal">💗</div><div class="front"></div></div>
+  <p>Tap to open 💌</p>
+</section>
+<div class="letter" id="letter"><div class="paper" id="paper"></div></div>
+<div class="box" id="box"><div class="big" id="big"></div></div>
+<audio id="music" loop></audio>
+<button class="mute" id="mute" aria-label="Mute or unmute music" hidden>🔊</button>
+
+<!-- scripts are loaded in dependency order -->
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/candle.js"></script>
+<script src="js/music.js"></script>
+<script src="js/celebration.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/letter.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/canvas-confetti/1.9.3/confetti.browser.min.js" async></script>
+</body>
+</html>
