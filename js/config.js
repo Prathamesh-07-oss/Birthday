@@ -24,7 +24,22 @@ const PHOTOS = [
 // 👉 Your letter (keep the backticks; line breaks are kept as you type them)
 const LETTER = `Dear Pradnyaa,
 
-[WRITE YOUR LETTER HERE. Talk about how you met, what she means to you, a memory that makes you smile, and your wishes for her year ahead.]
+Happy Birthday,
+Devi chya jayanti chya divashi Devi ki jay ho. 🙏
+
+Jevha mi tula msg kelo "4 hrs to go", tevha chalu kelo he webpage build karaych. Me try kelo ki maximum goshti cover karu je mala mahiti aahet.
+
+Apn khara tr LKG-UKG madhech bhetlo hoto, but mala tevhach tevdh kahi athvat nahi. I consider ki real friends apn 10th madhe ani mostly attach zaloy. Phakt ek memory mhnje te lahanpani ch gathering ch photo ekch aahe.
+
+I am still unaware of what you mean to me. But yes, I love talking to you and enjoy your company. Also we share daily routine pictures like food and all to each other, which I really enjoy.
+
+And the thing I liked was we talk without judging each other and laugh at our lowest level jokes. To be frank, I enjoyed a lot discussing the moustache of mine, but not possibly done though.
+
+I will honestly say sorry about "jaun zop" that day. My intentions were very different.
+
+And thank you for giving me your company so as to enjoy it.
+
+Wishing you the best birthday ever. Enjoy your day, have fun, and be ready to tolerate me next year also. 
 
 Happy Birthday! 🎂`;
 
