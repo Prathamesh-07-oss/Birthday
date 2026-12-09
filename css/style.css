@@ -49,10 +49,17 @@ input{width:100%;font:inherit;font-size:1.05rem;padding:12px 16px;border:2px sol
 .row{display:flex}.row:nth-child(2){margin-left:calc(var(--w)/2)}
 .slot{--w:210px;width:var(--w);flex:none;position:relative;height:290px}
 .seg{position:absolute;left:0;right:0;top:0;height:34px;border-bottom:2px solid var(--wire);border-radius:0 0 50% 50%/0 0 100% 100%}
-.bulb{position:absolute;left:-6px;top:-8px;width:12px;height:16px;border-radius:50% 50% 45% 45%;background:var(--glow);
- box-shadow:0 0 10px 4px #ffd66bcc,0 0 28px 10px #ffd66b59;animation:tw 3s ease-in-out infinite}
-.slot:nth-child(2n) .bulb{animation-delay:-1s}.slot:nth-child(3n) .bulb{animation-delay:-2s}
-@keyframes tw{50%{opacity:.6}}
+.bulb{position:absolute;left:-6px;top:-8px;width:12px;height:16px;border-radius:50% 50% 45% 45%;background:var(--b,#ffd66b);
+ box-shadow:0 0 10px 4px var(--b1,#ffd66bcc),0 0 28px 12px var(--b2,#ffd66b59);animation:tw 2.4s ease-in-out infinite}
+/* coloured bulbs that blink in a wave along the wire */
+.slot:nth-child(4n+1) .bulb{--b:#ffd66b;--b1:#ffd66bcc;--b2:#ffd66b59}
+.slot:nth-child(4n+2) .bulb{--b:#ff9db0;--b1:#ff9db0cc;--b2:#ff9db059}
+.slot:nth-child(4n+3) .bulb{--b:#9fd3ff;--b1:#9fd3ffcc;--b2:#9fd3ff59}
+.slot:nth-child(4n+4) .bulb{--b:#b9f0c0;--b1:#b9f0c0cc;--b2:#b9f0c059}
+.slot:nth-child(2n) .bulb{animation-delay:-.6s}
+.slot:nth-child(3n) .bulb{animation-delay:-1.2s}
+.slot:nth-child(4n) .bulb{animation-delay:-1.8s}
+@keyframes tw{0%,100%{opacity:1;transform:scale(1)}45%{opacity:.18;transform:scale(.8)}}
 .pol{position:absolute;left:50%;top:26px;width:148px;margin-left:-74px;background:var(--paper);padding:8px 8px 10px;border:0;cursor:pointer;
  transform-origin:50% 0;transform:rotate(var(--r));box-shadow:0 6px 14px #46321447;transition:transform .35s cubic-bezier(.3,1.6,.5,1);font:inherit;color:inherit}
 .pol:hover{transform:rotate(0) scale(1.07);z-index:3}
@@ -80,3 +87,10 @@ input{width:100%;font:inherit;font-size:1.05rem;padding:12px 16px;border:2px sol
  padding:26px 22px;text-align:left;font-size:clamp(.9rem,3.7vw,1.05rem);line-height:30px;white-space:pre-wrap;box-shadow:0 20px 50px #0008;animation:pop .5s}
 @media (max-width:600px){.slot{--w:185px}.pol{width:132px;margin-left:-66px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.wall{scroll-behavior:auto}}
+
+/* contact block on the letter page — hidden until the letter is closed */
+.contact-block{margin-top:26px;display:flex;flex-direction:column;align-items:center;opacity:0;visibility:hidden;transform:translateY(10px);
+ transition:opacity .7s ease,transform .7s ease}
+.contact-block.on{opacity:1;visibility:visible;transform:none}
+.contact{margin:0 0 2px;font-size:.95rem;opacity:.85}
+a.btn{display:inline-block;text-decoration:none}
